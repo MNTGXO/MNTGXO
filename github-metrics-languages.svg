@@ -3,22 +3,22 @@
 <text x="20" y="32" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#58a6ff">Most used languages</text>
 <clipPath id="bar"><rect x="20" y="46" width="440" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)"><rect x="20" y="46" width="440" height="8" fill="#30363d"/>
-<rect x="20.00" y="46" width="312.62" height="8" fill="#3572A5"/>
-<rect x="332.62" y="46" width="56.01" height="8" fill="#A97BFF"/>
-<rect x="388.63" y="46" width="20.14" height="8" fill="#e34c26"/>
-<rect x="408.77" y="46" width="17.11" height="8" fill="#f1e05a"/>
-<rect x="425.88" y="46" width="10.17" height="8" fill="#3178c6"/>
-<rect x="436.05" y="46" width="5.73" height="8" fill="#dea584"/>
-<rect x="441.78" y="46" width="5.44" height="8" fill="#00ADD8"/>
-<rect x="447.23" y="46" width="5.24" height="8" fill="#b07219"/>
-<rect x="452.47" y="46" width="7.53" height="8" fill="#8b949e"/>
+<rect x="20.00" y="46" width="313.25" height="8" fill="#3572A5"/>
+<rect x="333.25" y="46" width="55.65" height="8" fill="#A97BFF"/>
+<rect x="388.89" y="46" width="20.01" height="8" fill="#e34c26"/>
+<rect x="408.90" y="46" width="17.21" height="8" fill="#f1e05a"/>
+<rect x="426.11" y="46" width="10.10" height="8" fill="#3178c6"/>
+<rect x="436.21" y="46" width="5.69" height="8" fill="#dea584"/>
+<rect x="441.91" y="46" width="5.41" height="8" fill="#00ADD8"/>
+<rect x="447.32" y="46" width="5.21" height="8" fill="#b07219"/>
+<rect x="452.53" y="46" width="7.47" height="8" fill="#8b949e"/>
 </g>
 <circle cx="25" cy="86" r="5" fill="#3572A5"/>
-<text x="38" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">Python <tspan fill="#8b949e">71.0%</tspan></text>
+<text x="38" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">Python <tspan fill="#8b949e">71.2%</tspan></text>
 <circle cx="245" cy="86" r="5" fill="#A97BFF"/>
-<text x="258" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">Kotlin <tspan fill="#8b949e">12.7%</tspan></text>
+<text x="258" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">Kotlin <tspan fill="#8b949e">12.6%</tspan></text>
 <circle cx="25" cy="110" r="5" fill="#e34c26"/>
-<text x="38" y="114" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">HTML <tspan fill="#8b949e">4.6%</tspan></text>
+<text x="38" y="114" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">HTML <tspan fill="#8b949e">4.5%</tspan></text>
 <circle cx="245" cy="110" r="5" fill="#f1e05a"/>
 <text x="258" y="114" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">3.9%</tspan></text>
 <circle cx="25" cy="134" r="5" fill="#3178c6"/>
