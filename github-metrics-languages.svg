@@ -3,13 +3,13 @@
 <text x="20" y="32" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#58a6ff">Most used languages</text>
 <clipPath id="bar"><rect x="20" y="46" width="440" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)"><rect x="20" y="46" width="440" height="8" fill="#30363d"/>
-<rect x="20.00" y="46" width="292.45" height="8" fill="#3572A5"/>
-<rect x="312.45" y="46" width="81.38" height="8" fill="#A97BFF"/>
-<rect x="393.83" y="46" width="18.66" height="8" fill="#e34c26"/>
+<rect x="20.00" y="46" width="292.46" height="8" fill="#3572A5"/>
+<rect x="312.46" y="46" width="81.37" height="8" fill="#A97BFF"/>
+<rect x="393.84" y="46" width="18.66" height="8" fill="#e34c26"/>
 <rect x="412.50" y="46" width="16.02" height="8" fill="#f1e05a"/>
 <rect x="428.52" y="46" width="9.29" height="8" fill="#3178c6"/>
 <rect x="437.81" y="46" width="5.29" height="8" fill="#dea584"/>
-<rect x="443.10" y="46" width="4.97" height="8" fill="#00ADD8"/>
+<rect x="443.11" y="46" width="4.97" height="8" fill="#00ADD8"/>
 <rect x="448.08" y="46" width="4.79" height="8" fill="#b07219"/>
 <rect x="452.87" y="46" width="7.13" height="8" fill="#8b949e"/>
 </g>
