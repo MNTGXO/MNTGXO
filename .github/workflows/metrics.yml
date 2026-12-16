@@ -1,9 +1,9 @@
 name: Generate GitHub Metrics
 
 on:
-  schedule:
+ # schedule:
     # Runs every 7 hours
-    - cron: "0 */24 * * *"
+#    - cron: "0 */24 * * *"
   workflow_dispatch:
 
 # Never run two metrics jobs at once (avoids push conflicts)
