@@ -21,7 +21,7 @@ jobs:
   deploy:
     # This prototype lives in a private test repository. Deploy only after the
     # site is copied to the public user-site repository for mntgxo.github.io.
-    if: github.repository == 'MNTGXO/mntgxo.github.io'
+    if: github.repository == 'mntgxo.github.io/mntgxo'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
