@@ -19,9 +19,9 @@ concurrency:
 
 jobs:
   deploy:
-    # This prototype lives in a private test repository. Deploy only after the
-    # site is copied to the public user-site repository for mntgxo.github.io.
-    if: github.repository == 'mntgxo.github.io/mntgxo'
+    # This prototype lives in a private test repository. Deploy only in the
+    # existing public MNTGXO/MNTGXO repository where Pages is configured.
+    if: github.repository == 'MNTGXO/MNTGXO'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
